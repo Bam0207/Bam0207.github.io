@@ -51,6 +51,19 @@
 
 
 
+    <article class="project" id="tremor" data-short="Tremor: live earthquake map" data-tile="images/tremor.jpg" data-tile-pos="center" data-topics="code analysis">
+      <div class="photo contain"><img data-zoom src="images/tremor.jpg" alt="Tremor's dark map of the Americas with fault lines in orange, sensor stations as small dots and triangles, and recent quakes as numbered red circles, beside a list of quakes in the past hour"></div>
+      <div class="project-text">
+        <h2>Tremor</h2>
+        <p class="project-meta">Personal project · 2026</p>
+        <p class="project-lede">What would it look like to watch every earthquake sensor report in, live, on one map?</p>
+        <p>Tremor is a live earthquake map built entirely on open data. It combines home sensors from the GeoShake network, about 800 US government and university seismic stations streamed through EarthScope, agency reports from USGS and EMSC, and National Weather Service tsunami notices. Reports of the same quake are joined into one, and the map flags "possible shaking" when three or more neighboring sensors trigger within wave-travel time of each other. It keeps only the last hour, and the fault layer was prepared in QGIS.</p>
+        <p class="project-result"><strong>Result:</strong> A public map that shows, for each quake, which sources reported it and how quickly they did.</p>
+
+        <ul class="tags"><li>TypeScript</li><li>MapLibre</li><li>Real-time data</li><li>QGIS</li></ul>
+        <div class="links"><a class="btn" href="https://bam0207.github.io/Tremor/" target="_blank" rel="noopener">Open Tremor</a><a class="btn" href="https://github.com/Bam0207/Tremor" target="_blank" rel="noopener">View the code</a></div>
+      </div>
+    </article>
     <article class="project" id="groundwater-contours" data-short="Groundwater elevation contours" data-tile="images/groundwater-contours.svg" data-tile-pos="center" data-topics="water code analysis">
       <figure class="gw-fig"><div class="photo contain"><img data-zoom src="images/groundwater-contours.svg" alt="Animated illustration of groundwater elevation contours drawn from monitoring wells, stepping through 2000, 2005, 2010, 2015, 2020 and 2025"></div><figcaption>How the workflow works: well measurements become a contour surface for every five years. Simplified illustration.</figcaption></figure>
       <div class="project-text">
