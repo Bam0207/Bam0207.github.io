@@ -56,11 +56,11 @@
       <div class="project-text">
         <h2>Tremor</h2>
         <p class="project-meta">Personal project · 2026</p>
-        <p class="project-lede">What would it look like to watch every earthquake sensor report in, live, on one map?</p>
-        <p>Tremor is a live earthquake map built entirely on open data. It combines home sensors from the GeoShake network, about 800 US government and university seismic stations streamed through EarthScope, agency reports from USGS and EMSC, and National Weather Service tsunami notices. Reports of the same quake are joined into one, and the map flags "possible shaking" when three or more neighboring sensors trigger within wave-travel time of each other. It keeps only the last hour, and the fault layer was prepared in QGIS.</p>
-        <p class="project-result"><strong>Result:</strong> A public map that shows, for each quake, which sources reported it and how quickly they did.</p>
+        <p class="project-lede">Can combining every open source of earthquake data catch a quake sooner than any one source on its own?</p>
+        <p>Official earthquake reports can take minutes to come out. Raw sensor readings arrive within seconds, but they are noisy. Tremor brings both together on one live map: shaking recorded by low-cost home sensors (GeoShake) and about 800 government and university seismic stations (EarthScope), alongside official reports from USGS and EMSC and tsunami notices from the National Weather Service. When three or more nearby sensors pick up shaking within the time a seismic wave takes to travel between them, Tremor flags it as possible shaking, often before any agency has reported the quake. Reports of the same quake from different sources are then matched up, so you can see which source caught it first and how long each one took.</p>
+        <p class="project-result"><strong>Result:</strong> A live, experimental map that compares how fast each kind of data detects the same earthquake. It is not a safety warning system.</p>
 
-        <ul class="tags"><li>TypeScript</li><li>MapLibre</li><li>Real-time data</li><li>QGIS</li></ul>
+        <ul class="tags"><li>TypeScript</li><li>MapLibre</li><li>Real-time data</li><li>Sensor networks</li><li>QGIS</li></ul>
         <div class="links"><a class="btn" href="https://bam0207.github.io/Tremor/" target="_blank" rel="noopener">Open Tremor</a><a class="btn" href="https://github.com/Bam0207/Tremor" target="_blank" rel="noopener">View the code</a></div>
       </div>
     </article>
